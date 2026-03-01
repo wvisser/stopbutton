@@ -1,12 +1,12 @@
-import { defineAuth } from '@aws-amplify/backend';
+import { defineAuth, secret } from '@aws-amplify/backend';
 
 export const auth = defineAuth({
   loginWith: {
     email: true,
     externalProviders: {
       google: {
-        clientId: process.env.GOOGLE_CLIENT_ID ?? '',
-        clientSecret: process.env.GOOGLE_CLIENT_SECRET ?? '',
+        clientId: secret('GOOGLE_CLIENT_ID'),
+        clientSecret: secret('GOOGLE_CLIENT_SECRET'),
         scopes: ['email', 'profile', 'openid'],
         attributeMapping: {
           email: 'email',
@@ -17,12 +17,12 @@ export const auth = defineAuth({
       },
       callbackUrls: [
         'http://localhost:5173',
-        process.env.AMPLIFY_APP_URL ?? '',
-      ].filter(Boolean),
+        'https://main.d2om9rlwz7w7af.amplifyapp.com',
+      ],
       logoutUrls: [
         'http://localhost:5173',
-        process.env.AMPLIFY_APP_URL ?? '',
-      ].filter(Boolean),
+        'https://main.d2om9rlwz7w7af.amplifyapp.com',
+      ],
     },
   },
   userAttributes: {
