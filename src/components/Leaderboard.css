@@ -1,0 +1,136 @@
+.leaderboard {
+  background: #151515;
+  border-left: 1px solid #2a2a2a;
+  padding: 1.5rem;
+  overflow-y: auto;
+  max-height: calc(100vh - 57px);
+}
+
+.leaderboard h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #aaa;
+  margin-bottom: 1.25rem;
+}
+
+.leaderboard h3 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #666;
+  margin-bottom: 0.75rem;
+}
+
+.day-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.day-filter button {
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+  border: 1px solid #333;
+  background: transparent;
+  color: #888;
+  font-size: 0.8rem;
+  transition: all 0.15s;
+}
+
+.day-filter button:hover {
+  border-color: #555;
+  color: #ccc;
+}
+
+.day-filter button.active {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+.tally-section {
+  margin-bottom: 2rem;
+}
+
+.tally-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tally-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: #1e1e1e;
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+}
+
+.tally-list li.first-place {
+  border-color: #c0392b;
+  background: #1e0808;
+}
+
+.rank {
+  font-size: 0.75rem;
+  color: #555;
+  width: 2rem;
+}
+
+.name {
+  flex: 1;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.count {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--red);
+}
+
+.history-section {
+  margin-top: 1rem;
+}
+
+.history-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.history-list li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #1e1e1e;
+  color: #bbb;
+}
+
+.history-name {
+  font-weight: 500;
+}
+
+.history-time {
+  color: #555;
+}
+
+.empty {
+  color: #555;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.loading {
+  color: #555;
+  font-size: 0.85rem;
+}
